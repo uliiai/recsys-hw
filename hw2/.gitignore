@@ -1,0 +1,40 @@
+# Data and archives
+data/
+*.tar.gz
+*.gz
+*.zip
+*.parquet
+*.jsonl
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python and Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.cache/
+.pytest_cache/
+hf_cache/
+
+# Model weights, embeddings, and heavy caches
+*.npz
+*.npy
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.pkl
+*.joblib
+*.cbm
+*.lgb
+
+# OS and logs
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*

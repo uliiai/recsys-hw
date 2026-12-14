@@ -1,0 +1,9 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "torch": "2.15.0+cpu",
+  "lightgbm": "4.7.0",
+  "seed": 42,
+  "archive_sha256": "fccb1606c88648bfb991a92d15f94fa0fd789ccb0e1f74111f14915c28dcfeb3"
+}
