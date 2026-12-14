@@ -1,16 +1,45 @@
+# Data and archives
 data/
+hw1/data/
+hw2/data/
+*.tar.gz
+*.gz
+*.zip
+*.xlsx
+*.parquet
+*.csv.gz
+*.jsonl
+
+# Virtual environments
 .venv/
+venv/
+env/
+
+# Python and Jupyter caches
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 .cache/
-.DS_Store
+.pytest_cache/
+hf_cache/
+
+# Model weights, artifacts, and heavy binary files
 *.npz
+*.npy
 *.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
 *.pkl
-*.parquet
-*.xlsx
-*.zip
+*.joblib
+*.cbm
+*.txt.model
+*.lgb
+
+# OS and logs
+.DS_Store
+Thumbs.db
 *.log
 .env
 .env.*
